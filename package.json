@@ -11,6 +11,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "pins": "node scripts/pins.mjs",
+    "pins:phytomem2": "node scripts/pins-v2.mjs",
     "video": "node scripts/video.mjs"
   },
   "dependencies": {
